@@ -1,11 +1,9 @@
-from agents import Agent, AsyncOpenAI, RunConfig, OpenAIChatCompletionsModel, Runner, function_tool, RunContextWrapper, input_guardrail, GuardrailFunctionOutput, enable_verbose_stdout_logging, ModelSettings
+from agents import Agent, AsyncOpenAI, RunConfig, OpenAIChatCompletionsModel, Runner, function_tool, RunContextWrapper, input_guardrail, GuardrailFunctionOutput, ModelSettings
 from dotenv import load_dotenv
 from pydantic import BaseModel
 import os
 
 load_dotenv()
-
-enable_verbose_stdout_logging()
 
 gemini_api_key = os.getenv("GEMINI_API_KEY")
 
